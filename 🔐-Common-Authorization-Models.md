@@ -1,4 +1,4 @@
-## 1. Discretionary Access Control (DAC)
+# 1. Discretionary Access Control (DAC)
 - **Definition**: Resource owner decides who can access their resources.  
 - **Example**:  
   - Alice owns `report.docx` and explicitly grants Bob **read access**.  
@@ -6,7 +6,7 @@
 
 ---
 
-## 2. Mandatory Access Control (MAC)
+# 2. Mandatory Access Control (MAC)
 - **Definition**: Access is enforced by a central authority, based on labels/classifications. Users cannot change permissions.  
 - **Example**:  
   - Military systems:  
@@ -16,7 +16,7 @@
 
 ---
 
-## 3. Role-Based Access Control (RBAC)
+# 3. Role-Based Access Control (RBAC)
 - **Definition**: Access is assigned to roles, and users inherit permissions from their roles.  
 - **Example**:  
   - In a hospital system:  
@@ -26,7 +26,7 @@
 
 ---
 
-## 4. Attribute-Based Access Control (ABAC)
+# 4. Attribute-Based Access Control (ABAC)
 - **Definition**: Access is based on attributes of user, resource, and environment. Policies are expressed as logical rules.  
 - **Example**:  
   - Policy: *"A manager can approve expense reports if the report amount < $5000 and requestor is in their department."*  
@@ -37,7 +37,7 @@
 
 ---
 
-## 5. Access Control Lists (ACLs)
+# 5. Access Control Lists (ACLs)
 - **Definition**: Each resource maintains a list of subjects and their allowed actions.  
 - **Example**:  
   - `bucket1` in AWS S3 ACL:  
